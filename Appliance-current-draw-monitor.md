@@ -30,8 +30,6 @@ per terminare:
 screen -S current -X exit
 
 ## RESOURCES:
-ho seguito principalmente il seguente tutorial per NodeMCU:
-http://www.instructables.com/id/NodeMCU-MQTT-Basic-Example/
-ho seguito il seguente tutorial per GOOGLE SHEETS:
-https://wp.josh.com/2014/06/04/using-google-spreadsheets-for-logging-sensor-data/
+ho seguito principalmente il seguente [tutorial per NodeMCU](http://www.instructables.com/id/NodeMCU-MQTT-Basic-Example/)
 
+ho seguito il seguente [tutorial per GOOGLE SHEETS](https://wp.josh.com/2014/06/04/using-google-spreadsheets-for-logging-sensor-data/)
