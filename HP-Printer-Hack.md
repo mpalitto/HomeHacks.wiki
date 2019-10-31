@@ -14,6 +14,17 @@ Look into the HP-Printer-Hack folder for the Sever bash code
 ### Install required scripts
 copy [sendScanned.sh](https://github.com/mpalitto/HomeHacks/tree/HP-Printer-Hack/HP-Printer-Hack) file to the Linux Server`root` directory
 
+edit the file and fill with **your** info the following 2 lines of the script
+
+```
+LinuxUserName="your-linux-username" #Linux Server user name whom network folder belongs to
+sendTo="userName@example.com" #The email address to whom the email with PDF attached is going to be sent to
+```
+
+make the script executable by using the following command-line:
+
+`chmod +x /root/sendScanned.sh`
+
 To the server `/etc/rc.local` file, add the following line
 
 `nohup /root/sendScanned.sh &`
@@ -34,7 +45,7 @@ from the Linux Server edit `/etc/ssmtp/ssmtp.conf` by adding the following lines
 
 ```
 mailhub=smtp.gmail.com:587
-AuthUser=your-gmail-address(e.g. username@gmail.com)
+AuthUser=your-gmail-address(e.g. yourUserName@gmail.com)
 AuthPass=the-gmail-generated-APP-password
 UseTLS=YES
 UseSTARTTLS=YES
@@ -50,8 +61,8 @@ At the end of `/etc/samba/smb.conf` append the following lines
 
 ```
 [scannerDrive]
-path = /path/to/network-drive-folder
-valid users = linux-user-name
+path = /path/to/scannerDrive (e.g. /home/your-linux-username/scannerDrive)
+valid users = your-linux-username (e.g. pincopallo)
 read only = no
 ```
 
