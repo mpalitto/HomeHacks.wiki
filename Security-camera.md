@@ -1,0 +1,1 @@
+[blog to follow](https://towardsdatascience.com/build-a-realtime-object-detection-web-app-in-30-minutes-7ad0cb2231fb)
